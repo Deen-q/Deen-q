@@ -33,3 +33,11 @@ Creator of **[TweakForge](https://tweakforge.tools)**, an educational, non-CLI a
 <br>
 <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" width="48" height="48" alt="Ubuntu" /></a>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="48" height="48" alt="Docker" /></a> <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="GitHub Actions" /></a>
+
+### Consistent upskilling in 2026
+
+**145 active days and 696 exercises solved** on [Boot.dev](https://www.boot.dev), a backend development course platform (as of 2026-12-29). Completed courses in Python, Linux, Object-Oriented Programming (OOP), Go and SQL (Structured Query Language).
+
+**Code examples:** [Go mini project](https://github.com/Deen-q/pokedexcli) · [Python mini project](https://github.com/Deen-q/trial_by_three_RPG) · [SQL practice + notes](https://github.com/Deen-q/sqlpractice)
+
+<img width="480" alt="Boot.dev 2026 year in review: 696 solves, 145 active days" src="https://github.com/user-attachments/assets/445dbcd3-f6d0-450f-9652-c7df5d83a8aa" />
